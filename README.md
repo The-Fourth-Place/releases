@@ -1,13 +1,10 @@
 # The Fourth Place for Android
 
-**[Download the latest APK](https://github.com/The-Fourth-Place/releases/releases/latest/download/the-fourth-place.apk)**
+The Android app has moved to Google Play, so there are no downloads here anymore.
 
-## Installing
+To get it, follow the steps at **https://www.thefourthplace.me/beta#android**:
 
-1. Open the link above on your Android phone.
-2. When the download finishes, tap it. If Android asks, allow your browser to install apps.
-3. Open The Fourth Place.
+1. Join our testers group with the Google account you use for the Play Store.
+2. Open https://play.google.com/apps/testing/com.thefourthplace.app on your phone, tap **Become a tester**, and install from Google Play.
 
-Updates appear here as new releases. Installing a newer APK keeps your account and settings.
-
-iPhone users get The Fourth Place through TestFlight.
+If you have the old version installed and Google Play can't install over it, uninstall the old one first. Your account is kept, and you just sign in again.
